@@ -48,7 +48,7 @@ Nhập đường dẫn đến **thư mục gốc** của Java pack (nơi có `pa
 
 ✅ Ví dụ đúng:
 ```
-C:\Users\thedo\Downloads\MyJavaPack
+C:\Users\HoangNam\Downloads\MyJavaPack
 ```
 
 ❌ Không nhập path đến file zip — phải giải nén trước.
@@ -65,7 +65,7 @@ Thư mục để lưu Bedrock pack đã convert. Nhấn **Enter** để dùng m�
 
 ✅ Ví dụ:
 ```
-C:\Users\thedo\Desktop\BedrockPacks
+C:\Users\HoangNam\Desktop\BedrockPacks
 ```
 
 ---
